@@ -1,0 +1,6 @@
+{
+  "name": "Rajwada Palace - Tadoba",
+  "description": "Experience the unforgettable luxury of Rajwada Palace, a sanctuary nestled near Tadoba Tiger Reserve where royalty meets wilderness.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
